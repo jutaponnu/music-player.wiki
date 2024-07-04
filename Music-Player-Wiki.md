@@ -37,3 +37,23 @@
    ```bash
    cp .env.example .env
    vim .env
+
+## 実行方法
+   ```bash
+   npm start  # もしくはpython main.py
+
+### 3. 使用方法
+プロジェクトの使い方や主な機能の説明を提供します。
+
+```markdown
+# 使用方法
+
+## 基本的な使い方
+1. [最初のステップ]
+2. [次のステップ]
+3. [結果の確認]
+
+例:
+```bash
+npm run example-command
+# 結果の出力
