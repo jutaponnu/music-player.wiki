@@ -24,23 +24,28 @@
 1. リポジトリをクローンします:
    ```bash
    git clone https://github.com/username/repository.git
+   ```
 
 2. ディレクトリに移動します:
    ```bash
    cd repository
+   ```
 
 3. 依存関係をインストールします:
    ```bash
    npm install  # もしくはpip install -r requirements.txt
+   ```
 
 4. 必要に応じて設定ファイルをコピーして編集します:
    ```bash
    cp .env.example .env
    vim .env
+   ```
 
 ## 実行方法
    ```bash
    npm start  # もしくはpython main.py
+   ```
 
 
 ### 3. 使用方法
